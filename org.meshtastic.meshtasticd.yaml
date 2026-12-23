@@ -203,8 +203,8 @@ modules:
           - -Dzshcompletiondir=no
         sources:
           - type: archive
-            url: https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.32.0/libinput-1.32.0.tar.gz
-            sha256: 7dd6c1ca964c86eb6810ccd6639cda634e68bdca43bf3afec39e94e942fac8d4
+            url: https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.33.1/libinput-1.33.1.tar.gz
+            sha256: 3e76b6840a74ad2392cf03bfa16ca21209ed555e1c50c7bc193821c9c209053b
             x-checker-data:
               type: anitya
               project-id: 5781
