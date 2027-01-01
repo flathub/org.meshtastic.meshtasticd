@@ -68,8 +68,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/meshtastic/firmware.git
-        tag: v2.7.26.54e0d8d
-        commit: 54e0d8d0ab2ff56b3a9ce967e53f79e49af560fb
+        tag: v2.8.4.f14ced3
+        commit: f14ced3b2a4dbf7afbbf58fc460f278cdaf3298b
         x-checker-data:
           is-main-source: true
           type: json
@@ -81,8 +81,8 @@ modules:
         paths:
           - patches/stdcppfs.patch
       - type: archive
-        url: https://github.com/meshtastic/firmware/releases/download/v2.7.26.54e0d8d/platformio-deps-native-tft-2.7.26.54e0d8d.zip
-        sha256: 9ce0661d576e0297213890872399379e0faa7c4c1210d8e43ff16114f6860632
+        url: https://github.com/meshtastic/firmware/releases/download/v2.8.4.f14ced3/platformio-deps-native-tft-2.8.4.f14ced3.zip
+        sha256: 69ab450059efd43582ab8b1e9bb32f80e6906767065e7443afe7c97c9dd8f504
         strip-components: 1
         dest: pio
         x-checker-data:
